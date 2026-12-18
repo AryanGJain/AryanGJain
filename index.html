@@ -6,8 +6,11 @@
 <title>Aryan Jain · Cornell Dyson '27 · Business Analytics</title>
 <meta name="description" content="Aryan Jain, senior at Cornell University's Dyson School of Applied Economics and Management, concentrating in Business Analytics.">
 <meta property="og:title" content="Aryan Jain">
-<meta property="og:description" content="Senior at Cornell Dyson · Business Analytics · Data & AI">
-<meta property="og:image" content="profile.jpg">
+<meta property="og:description" content="Senior at Cornell Dyson · Incoming Business Analyst at Kearney">
+<meta property="og:image" content="https://aryangjain.github.io/AryanGJain/profile.jpg">
+<meta property="og:url" content="https://aryangjain.github.io/AryanGJain/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://aryangjain.github.io/AryanGJain/">
 <meta name="theme-color" content="#E7E7DB">
 <style>
   :root{
@@ -124,6 +127,20 @@
   .job li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1px;background:var(--accent)}
   @media (max-width:820px){.job{grid-template-columns:1fr;gap:18px}}
 
+  .role-title .tag{display:inline-block;vertical-align:middle;margin-left:8px;font:500 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:var(--bone);padding:5px 8px;border-radius:999px}
+
+  /* Client projects */
+  .lede{margin:18px 0 0;color:var(--graphite);font-size:clamp(17px,1.8vw,20px);line-height:1.45;max-width:46ch}
+  .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+  .project{border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;transition:background .25s ease-out,border-color .25s ease-out}
+  .project:hover{background:var(--sand);border-color:transparent}
+  .p-top{display:flex;flex-direction:column;gap:6px;margin-bottom:40px}
+  .p-top .case{font:500 12px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .p-top time{font:500 12px/1.3 var(--mono);color:var(--muted)}
+  .project h3{font-size:clamp(24px,2.6vw,30px);letter-spacing:-.03em;line-height:1.05;margin:0 0 14px;font-weight:650}
+  .project p{margin:0;color:var(--graphite);line-height:1.6}
+  @media (max-width:900px){.projects{grid-template-columns:1fr}.p-top{margin-bottom:22px}}
+
   /* Education */
   .edu{display:grid;grid-template-columns:1fr 2fr;gap:clamp(20px,5vw,64px)}
   .edu-card{background:var(--bone);border-radius:18px;padding:clamp(24px,4vw,40px)}
@@ -160,6 +177,13 @@
     .kv{grid-template-columns:1fr}
     .fact b{font-size:clamp(20px,6.4vw,24px)}
   }
+  @media (max-width:400px){
+    .facts .wrap{grid-template-columns:1fr}
+    .fact,.fact:first-child{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-left:0}
+    .fact+.fact{border-top:1px solid var(--line)}
+    .fact b{min-width:96px;font-size:22px}
+    .fact span{margin-top:0}
+  }
   footer{padding:28px 0 36px;font-size:14px;color:#94948D}
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   footer a{text-decoration:none}
@@ -188,6 +212,7 @@
     <ul class="links" id="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact" class="btn">Get in touch</a></li>
@@ -201,7 +226,7 @@
       <div class="reveal">
         <div class="label">Student · Cornell University</div>
         <h1>Aryan<br><span class="soft">Jain.</span></h1>
-        <p class="role">Senior at Cornell's Dyson School, focused on business analytics, data and AI.</p>
+        <p class="role">Senior at Cornell's Dyson School and incoming Business Analyst at Kearney.</p>
         <div class="cta">
           <a class="btn" href="resume.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a>
           <a class="btn ghost" href="#contact">Contact</a>
@@ -217,14 +242,14 @@
   <div class="facts" aria-label="At a glance">
     <div class="wrap">
       <div class="fact reveal"><b>Dec '26</b><span>Cornell Dyson graduation</span></div>
-      <div class="fact reveal" style="--d:60ms"><b>70+</b><span>AI agents analyzed at EXL</span></div>
-      <div class="fact reveal" style="--d:120ms"><b>2×</b><span>Internships at EXL Service</span></div>
+      <div class="fact reveal" style="--d:60ms"><b>Kearney</b><span>Incoming Business Analyst, July 2027</span></div>
+      <div class="fact reveal" style="--d:120ms"><b>70+</b><span>AI agents analyzed at EXL</span></div>
     </div>
   </div>
 
   <section class="block about" id="about">
     <div class="wrap head">
-      <div class="reveal"><div class="label">About</div><div class="count">01 / 05</div></div>
+      <div class="reveal"><div class="label">About</div><div class="count">01 / 06</div></div>
       <p class="reveal">My name is Aryan Jain and I am a senior at Cornell University majoring in Applied Economics and Management <span class="soft">with a concentration in Business Analytics.</span></p>
     </div>
   </section>
@@ -232,13 +257,26 @@
   <section class="block dark" id="experience">
     <div class="wrap">
       <div class="head">
-        <div class="reveal"><div class="label">Professional Experience</div><div class="count">02 / 05</div></div>
+        <div class="reveal"><div class="label">Professional Experience</div><div class="count">02 / 06</div></div>
         <h2 class="reveal">Where I've worked.</h2>
       </div>
 
       <article class="job reveal">
         <div>
-          <div class="case">CASE 01/02</div>
+          <div class="case">CASE 01/03</div>
+          <h3>Kearney</h3>
+          <div class="loc">New York, NY</div>
+        </div>
+        <div>
+          <div class="role-block">
+            <div class="role-title"><h4>Incoming Business Analyst – General Practice <span class="tag">Full-time</span></h4><time>July 2027</time></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="job reveal">
+        <div>
+          <div class="case">CASE 02/03</div>
           <h3>EXL Service</h3>
           <div class="loc">New York, NY</div>
         </div>
@@ -263,7 +301,7 @@
 
       <article class="job reveal">
         <div>
-          <div class="case">CASE 02/02</div>
+          <div class="case">CASE 03/03</div>
           <h3>The Perfume Center of America</h3>
           <div class="loc">Ronkonkoma, NY</div>
         </div>
@@ -280,9 +318,38 @@
     </div>
   </section>
 
+  <section class="block" id="projects">
+    <div class="wrap">
+      <div class="head">
+        <div class="reveal"><div class="label">Client Projects</div><div class="count">03 / 06</div></div>
+        <div>
+          <h2 class="reveal">Client projects.</h2>
+          <p class="lede reveal">Consulting engagements as an Analyst with Cornell Global Research &amp; Consulting Group (GRC).</p>
+        </div>
+      </div>
+      <div class="projects">
+        <article class="project reveal">
+          <div class="p-top"><span class="case">01 · Spring 2026</span><time>Jan 2026 – May 2026</time></div>
+          <h3>Cotopaxi</h3>
+          <p>Developed a standardized success metric scorecard for ~19 grantee partners across ~10 countries &amp; a grantee-led learning system through stakeholder interviews; delivered findings to Cotopaxi leadership.</p>
+        </article>
+        <article class="project reveal" style="--d:60ms">
+          <div class="p-top"><span class="case">02 · Fall 2025</span><time>Sep 2025 – Dec 2025</time></div>
+          <h3>Girls Who Invest</h3>
+          <p>Led a communication audit &amp; competitor benchmarking study (SEO, Project Destined, Forte Foundation) to reposition GWI's messaging for 30,000+ applicants; presented recommendations to GWI stakeholders.</p>
+        </article>
+        <article class="project reveal" style="--d:120ms">
+          <div class="p-top"><span class="case">03 · Spring 2025</span><time>Jan 2025 – Jun 2025</time></div>
+          <h3>Guayakí Yerba Mate</h3>
+          <p>Benchmarked 3+ gamification platforms on KPI tracking &amp; Shopify/Salesforce integration; designed a rewards system &amp; 10+ campus initiatives implemented into the live app for 11,000+ users.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section class="block sand" id="education">
     <div class="wrap edu">
-      <div class="reveal"><div class="label">Education</div><div class="count">03 / 05</div></div>
+      <div class="reveal"><div class="label">Education</div><div class="count">04 / 06</div></div>
       <div class="edu-card reveal">
         <h3>Cornell University</h3>
         <p class="sub">Charles H. Dyson School of Applied Economics &amp; Management · Ithaca, NY</p>
@@ -304,7 +371,7 @@
   <section class="block" id="skills">
     <div class="wrap">
       <div class="head">
-        <div class="reveal"><div class="label">Skills</div><div class="count">04 / 05</div></div>
+        <div class="reveal"><div class="label">Skills</div><div class="count">05 / 06</div></div>
         <div class="skill-groups">
           <div class="skill-group reveal">
             <h3>Data &amp; Analysis</h3>
@@ -329,7 +396,7 @@
 
   <section class="block dark contact" id="contact">
     <div class="wrap">
-      <div class="label">Contact</div><div class="count">05 / 05</div>
+      <div class="label">Contact</div><div class="count">06 / 06</div>
       <h2 class="reveal">Let's talk. <span class="soft">I'd love to hear from you.</span></h2>
       <div class="rows reveal">
         <a class="row" href="mailto:agj33@cornell.edu"><small>Email</small><span>agj33@cornell.edu</span><i aria-hidden="true">↗</i></a>
